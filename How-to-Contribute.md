@@ -6,7 +6,7 @@ There are many ways to contribute to moja global. Here is how you can get starte
 
 
 
-*   [Bug reports and fixes](https://github.com/moja-global/About-moja-global/wiki/How-to-Report-or-Fix-Bugs)
+*   [Bug reports and fixes](https://github.com/moja-global/.github/wiki/How-to-Report-Bugs)
 *   User Feedback
 *   Request Features
 *   Science Contribution and Review
