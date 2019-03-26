@@ -1,4 +1,7 @@
-Welcome to moja global!
+Welcome to moja global! Thank you for your contribution. 
 
-The moja global community is excited that you are interested in our work and might even consider making a contribution to our projects. We hope our collaboration will be a great way for you to learn, sharpen your skills, demonstrate your ability, enjoy helping others and get to know others who are concerned about our climate and forests.
+These topics are covered in this Wiki:
+[How to make a contribution](https://github.com/moja-global/.github/blob/master/CONTRIBUTING.md)
+[How to start a project]()
+
 
