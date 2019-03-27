@@ -38,5 +38,5 @@
 ### Financial Resources
 * UK Funding Agreement
 * Canadian Funding Agreement
-* 1 other Funding Agreements
+* 1 other Funding Agreement
 * Pipeline with 2 additional funding streams for 2019
