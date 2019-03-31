@@ -6,7 +6,7 @@
 
 ## What is the moja global Strategic Plan  
 
-The Strategic Plan is an agreement reached between the users of moja global tools how to best reach its objective, i.e. the widest possible use of and collaboration on open source software to better manage the land sector. The Strategic Plan provides direction and focus. It also builds consensus because discussion between users creates a better understanding of the needs and thus the priorities.
+The Strategic Plan is an agreement reached between the users of moja global tools on how to best reach their joint objective, i.e. the widest possible use of and collaboration on open source software to better manage the land sector. The Strategic Plan provides direction and focus. It also builds consensus because discussion between users creates a better understanding of the needs and thus the priorities.
 
 ## What does the Strategic Plan Look Like?
 
