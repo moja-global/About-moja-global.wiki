@@ -1,7 +1,7 @@
 ## Targets for end of 2017
 
 ### Results
-* 
+* Increase number of users
 * Establish Strategy Board
 * Invite users 
 
