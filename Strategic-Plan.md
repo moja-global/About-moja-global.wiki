@@ -1,14 +1,15 @@
-## The annual Strategic Plans
+## The Annual Strategic Plans
 *   [2019](https://github.com/moja-global/.github/wiki/Strategic-Plan-2019)
 *   [2018](https://github.com/moja-global/.github/wiki/Strategic-Plan-2018)
 *   [2017](https://github.com/moja-global/.github/wiki/Strategic-Plan-2017)
 
 
-## What is the moja global Strategic Plan  
+## What Is the moja global Strategic Plan  
 
-The Strategic Plan is an agreement reached between the users of moja global tools on how to best reach their joint objective, i.e. the widest possible use of and collaboration on open source software to better manage the land sector. The Strategic Plan provides direction and focus. It also builds consensus because discussion between users creates a better understanding of the needs and thus the priorities.
+The Strategic Plan is an agreement reached between the users of moja global tools on how to best reach their joint objective, i.e. the widest possible use of and collaboration on open source software to better manage the land sector. The Strategic Plan provides direction and focus. It also builds consensus because discussion between users creates a better understanding of the needs and thus the priorities. Anybody can [make suggestions to the Strategic Plan](). 
 
-## What does the Strategic Plan Look Like?
+
+## What Does the Strategic Plan Look Like?
 
 The Strategic Plan is as simple as possible. It states clear targets for each of the following layers: 
 *   Results
@@ -22,10 +23,10 @@ The four layers of the strategic plan are based on the Balanced Scorecard for no
 ## Development of the Strategic Plan  
 
 The following steps are followed to develop the next Strategic Plan:
-1.   In November, suggestions for the Strategic Plan submitted to GitHub are collected and used a basis for discussion 
+1.   In November, suggestions for the Strategic Plan submitted on GitHub are collected and used as a basis for discussion 
 1.   Through interviews with the Strategy Board Members individually and with (potential) users of moja global tools, targets for each of the 4 layers will be defined and prioritized  
-2.   In the same interviews, Strategy Board Members and (potential) users are asked to commit in kind or in cash contributions or potential sources where such contributions can be obtained
-3.   A draft Strategic Plan will be circulated to all Strategy Board Members and potential donors (possibly other stakeholders)
-4.   The final version of the Strategic Plan is approved in the Board Meeting in January
-
+1.   In the same interviews, Strategy Board Members and (potential) users are asked to commit in kind or in cash contributions or potential sources where such contributions can be obtained
+1.   A draft Strategic Plan will be circulated to all Strategy Board Members and potential donors (possibly other stakeholders)
+1.   The final version of the Strategic Plan is approved in the Board Meeting in January
+1.   The Strategy Board can review the Strategic Plan in their quarterly Board Meeting
 
