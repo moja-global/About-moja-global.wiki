@@ -1,7 +1,7 @@
 ## The annual Strategic Plans
-*   [2019]()
-*   [2018]()
-*   [2017]()
+*   [2019](https://github.com/moja-global/.github/wiki/Strategic-Plan-2019)
+*   [2018](https://github.com/moja-global/.github/wiki/Strategic-Plan-2018)
+*   [2017](https://github.com/moja-global/.github/wiki/Strategic-Plan-2017)
 
 
 ## What is the moja global Strategic Plan  
