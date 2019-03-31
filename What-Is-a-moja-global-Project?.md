@@ -9,5 +9,5 @@ There are two types of projects:
 
 
 
-1. **Strategy Initiated**: Every year moja global develops a [strategic plan](). The plan contains various projects. Anybody can [propose ideas for the strategic plan](). The Strategy Board prioritises and approves the plan and then tries to [mobilize the necessary resources]() to implement the projects. Anybody can [join these projects](). 
+1. **Strategy Initiated**: Every year moja global develops a [strategic plan](). The plan contains various projects. Anybody can [propose ideas for the strategic plan](https://github.com/moja-global/.github/wiki/How-to-Provide-Strategy-Advice). The Strategy Board prioritises and approves the plan and then tries to [mobilize the necessary resources]() to implement the projects. Anybody can [join these projects](). 
 2. **User Initiated:**  As a user, you can start a project that is important to you. You can [submit a project idea]() anytime. The idea of the project might come from your own need / preference or it might be an issue that was already listed on the issue backlog of a repository but that needs the contribution of several persons. In either case, thank you for [starting a moja global project](https://github.com/moja-global/.github/wiki/How-to-Start-a-New-Project).  
