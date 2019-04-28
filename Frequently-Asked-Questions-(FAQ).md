@@ -15,7 +15,7 @@
 
 
 
-**moja global promotes collaboration on and use of its open source tools**<a name="purposeAnswer"></a>   
+<a name="purposeAnswer">**moja global promotes collaboration on and use of its open source tools**</a>   
 (Misconception: hides certain commercial interests)
 
 moja global is a non-profit project under the non-profit Linux Foundation. It has no commercial interests. Its sole aim is to promote the widest possible collaboration on and use of its tools. More collaboration and use result in better software which results in more collaboration and use.
