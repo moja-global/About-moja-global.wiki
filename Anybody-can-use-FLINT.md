@@ -4,4 +4,4 @@ Designing a MRV system for the land sector is among the most complex things in t
 
 Some level of technical understanding is necessary to run the FLINT. But there is a big difference between the level of technical understanding needed to design your own national MRV system and the technical understanding needed to run the FLINT software and understand the calculations. Compare it to a car: to design a car one needs sophisticated skills. To maintain the car you need practical technical skills. Any lay person with a license can drive the car. 
 
-Even to run the system, a user can call on the support of (or hire) other users. Users can [only use their own resources , use support, or rely on software-as-a-service.] (https://docs.google.com/document/d/1W8GYRf2pGeI2MjR9eKpaCRSBeKvQlv9BxxGzBBJwxYU/edit?usp=sharing)
+Even to run the system, a user can call on the support of (or hire) other users. Users can [only use their own resources , use support, or rely on software-as-a-service.](https://docs.google.com/document/d/1W8GYRf2pGeI2MjR9eKpaCRSBeKvQlv9BxxGzBBJwxYU/edit?usp=sharing)
