@@ -1,4 +1,4 @@
-Users own and control moja global.
+Users own and control moja global. More [info on governance can be found here](https://github.com/moja-global/About-moja-global/wiki/moja-global-is-controlled-through-open-governance).
 
 All users have the right to take a seat on the board. The strategy board decides on strategy and budget. Currently the board is comprised of a Kenyan national, an American national, a Polish national, a Canadian national and a Ghanaian representative of the UNFCCC. The board supervises 2 co-directors, one is Belgian and one is Australian. The chair of the technical steering committee is a Canadian national.
 
