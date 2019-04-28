@@ -9,7 +9,7 @@
 [What licence is moja global using?](https://github.com/moja-global/About-moja-global/wiki/moja-global-uses-mostly-MPL2.0)
 
 #### FLINT  
-[What is FLINT?](https://github.com/moja-global/About-moja-global/wiki/FLINT-is-a-software-platform-to-estimate-emissions-and-sinks-of-greenhouse-gases-from-land-use)
+[What is FLINT?](https://github.com/moja-global/About-moja-global/wiki/FLINT-is-a-software-platform-to-estimate-emissions-and-sinks-of-greenhouse-gases-from-land-use)  
 [What is the difference between moja global and FLINT?](https://github.com/moja-global/About-moja-global/wiki/moja-global-is-an-organisation;-FLINT-is-a-software-tool)  
 [Can beginners use FLINT?](https://github.com/moja-global/About-moja-global/wiki/Anybody-can-use-FLINT)  
 [Can we continue to use our old system when switching to FLINT?](https://github.com/moja-global/About-moja-global/wiki/FLINT-works-with-whatever-is-already-in-place)  
