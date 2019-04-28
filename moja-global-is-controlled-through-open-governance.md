@@ -4,7 +4,7 @@ There are two sides to the organization:
 * Technical and Science contributions work bottom-up coordinated by the Technical Steering Committee
 * Strategic direction and budget are controlled more top-down by the Strategy Board
 
-<img src="https://github.com/moja-global/About-moja-global/blob/master/images/moja_global_Simple_Governance.png" width="100" >  
+<img src="https://github.com/moja-global/About-moja-global/blob/master/images/moja_global_Simple_Governance.png" width="700" >  
   
 
 ![](images/moja_global_Simple_Governance.png)
