@@ -1,1 +1,1 @@
-[FLINTpro](https://flintpro.com/) is a cloud-based version of the FLINT platform. 
+[FLINTpro](https://flintpro.com/) is a cloud-based version of the FLINT platform. It has been developed by the Mullion Group. Using FLINT for commercial purposes is allowed under the MPL2.0 licence. The Mullion Group is sharing all the improvements to the FLINT platform with the open source community. 
