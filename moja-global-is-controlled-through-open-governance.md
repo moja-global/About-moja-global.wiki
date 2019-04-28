@@ -4,9 +4,9 @@ There are two sides to the organization:
 * Technical and Science contributions work bottom-up coordinated by the Technical Steering Committee
 * Strategic direction and budget are controlled more top-down by the Strategy Board
 
-<img src="images/moja_global_Simple_Governance.png" width="300">
+<img src="images/moja_global_Simple_Governance.png" width="100" >
 
- 
+
 
 The technical / scientific development is bottom-up: 
 
