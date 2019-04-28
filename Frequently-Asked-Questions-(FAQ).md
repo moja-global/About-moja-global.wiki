@@ -20,4 +20,4 @@
 [What is GCBM?](https://github.com/moja-global/About-moja-global/wiki/GCBM-is-runs-CBM-science-models-on-the-FLINT-platform)
 
 #### FLINTpro  
-[What is FLINTpro?]()
+[What is FLINTpro?](https://github.com/moja-global/About-moja-global/wiki/FLINTpro-is-a-commercial-software-as-a-service-version-using-the-FLINT-platform)
