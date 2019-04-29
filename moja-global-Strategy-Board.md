@@ -4,7 +4,7 @@ All users are invited to sit on the Strategy Board to engage with each other and
 * The Board members will try to find support to implement the strategic plan. Most of the contributions are in kind (e.g. A country wants to develop a new soil module, so it will allocate a few scientist and a coder to the project. Other users will do the same. Jointly the project is implemented without cash.) But there are some necessary cash costs to keep moja global running. These are covered by voluntary contributions from users. The details can be found in the document: [moja global: who Pays?](https://docs.google.com/document/d/15KY1CkCxRzB9ZBp68OLc2eWYuC5W-rqCKnTLaIG4tbg/edit?usp=sharing)  
 * Finally, the Strategy Board approves expenditure. The minutes of the Board Meeting provide the official permission to the Linux Foundation to release the approved expenditure against submitted invoices.  
 
-The Strategy Board is established by the [moja global Charter](https://docs.google.com/document/d/1uCoKFFODf6g_1Bwq7lgRZRj96y_CLlkYlr03-ol2klI/edit?usp=sharing) under the Linux Foundation.
+The Strategy Board is established by the [moja global Charter](https://docs.google.com/document/d/1khEuy6rUgBexwBmr6b-eCjpSl9PqQlTeKvO5LhHW9Sg/edit?usp=sharing) under the Linux Foundation.
 
 The Strategy Board meets quarterly, attendance at meetings of the Strategy Board shall be limited to the members of the Strategy Board, invited guests (by the Chair of the Strategy Board) and Linux Foundation personnel. The [Agenda]() and [Minutes]() for each meeting are public (as decided by the Strategy Board). 
 
